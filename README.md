@@ -1,0 +1,2 @@
+# lintcode
+leetcode alternative account
